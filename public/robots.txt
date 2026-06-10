@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lappdog-towing-demo.thewateringhole.com/sitemap.xml
